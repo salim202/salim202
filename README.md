@@ -24,8 +24,6 @@ A workflow that finds confirmed transport orders and emails each carrier, writte
 
 ## What I work with
 
-| | |
-|---|---|
-| **Languages** | C++, C#, Java, Python, TypeScript, JavaScript, basic SQL |
-| **Tools** | Git, Docker, Linux, CMake, Qt, Unity, n8n, Ollama |
-| **I speak** | English, German, French, Arabic |
+- **Languages:** C++, C#, Java, Python, TypeScript, JavaScript, basic SQL
+- **Tools:** Git, Docker, Linux, CMake, Qt, Unity, n8n, Ollama
+- **I speak:** English, German, French, Arabic
